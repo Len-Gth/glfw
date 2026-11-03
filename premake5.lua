@@ -14,7 +14,7 @@ project "GLFW"
 		"src/init.c",
 		"src/input.c",
 		"src/monitor.c",
-		"srcvulkan.c",
+		"src/vulkan.c",
 		"src/window.c"
 	}
 
